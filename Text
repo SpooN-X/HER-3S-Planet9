@@ -1,0 +1,11 @@
+HER-3S/
+│
+├── README.md                  ← Main landing page (below)
+├── LICENSE                    ← CC0 1.0 (public domain)
+├── .gitignore                 ← Standard Python/DS9 ignore
+│
+├── HER-3S_Configurable.ipynb  ← The main configurable notebook
+├── HER-3S_B_SITTY_2035.reg    ← DS9 region file
+├── HER-3S_Visit_Schedule.csv  ← Official observing log
+└── assets/
+    └── HER-3S_VICTORY_2035.png  ← Your Nobel slide
